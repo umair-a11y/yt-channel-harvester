@@ -1,0 +1,18 @@
+# Secrets and local config
+.env
+
+# Generated state and output
+.cache/
+harvest/
+transcripts/
+
+# Logs and backups
+*.log
+*.bak
+*.bak-*
+
+# Dependencies
+node_modules/
+
+# OS cruft
+.DS_Store
